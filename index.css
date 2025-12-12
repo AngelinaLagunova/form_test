@@ -23,14 +23,15 @@ body{
 .form__input-container{
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 20% 5%;
+    gap: 20px 10px;
     width: 85%;
-    margin: auto;
+    margin: 5% auto;
 }
 
 .form__inner-block{
     width: 85%;
-    margin: auto;
+    margin: 5% auto;
+
 }
 
 .form__input-container-item {
@@ -66,16 +67,15 @@ body{
 
 
 .form__message-block{
-    margin: 1px;
     width: 95%;
     position: relative;
     padding: 2%;
     text-align: left;
     border-radius: 8px;
-    border: 1px solid rgb(38, 50, 56, 0.16);
+    border: 2px solid rgb(38, 50, 56, 0.16);
 }
 
-.form__textarea {
+.form__message-block textarea {
     border: none;
     outline: none;
     padding: 8px;
@@ -99,7 +99,6 @@ body{
 
 .form__message-block:hover {
     border: 2px solid #1BB55C;
-    margin: 0px;
 }
 
 .form__message-block:hover .form__hint {
@@ -109,7 +108,7 @@ body{
 .form__notice{
     color:#263238;
     font-size: 12px;
-    margin: 20px;
+    /* margin: 5%; */
 }
 
 .form__notice a {
@@ -117,7 +116,7 @@ body{
 }
 
 .form_button-block{
-    margin: 10px;
+    margin: 5%;
 }
 .form__button{
     background-color:#1BB55C;
