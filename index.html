@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <title>
+    </title>
+    <link href="index.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="form">
+        <form id="feedback-form">
+        <div class="form__title">Обратная форма</div>
+        <div class="form__input-container">
+            <div class="form__input-container-item">
+                <input class="form__input" type="text" id="fio" name="fio" placeholder="Иванов Иван Иванович" required>
+                <span class="form__hint">ФИО</span>
+            </div>
+            <div class="form__input-container-item">
+                <input class="form__input" type="text" id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+                <span class="form__hint">Телефон</span>
+
+            </div>
+            <div class="form__input-container-item">
+                <input class="form__input" type="text" id="email" name="email" placeholder="example@mail.ru">
+                <div id="emailError" class="error"></div>
+                <span class="form__hint">E-mail</span>
+
+            </div>
+        </div>
+        <div class="form__inner-block">
+            <div class="form__message-block">
+                <textarea class="form__textarea" id="message" name="message" placeholder="Пишите сообщение здесь"></textarea>
+                <span class="form__hint">Сообщение</span>
+            </div>
+
+        </div>
+    
+        <div class="form__notice">
+            Отправляя текст, вы соглашаетесь на <a href="#">обработку персональных данных</a>
+        </div>
+        <div class=".form_button-block">
+            <button class="form__button" type="submit"> Отправить </button>
+        </div>
+        </form>
+
+
+    </div>
+
+</body>
+
+<script src="index.js"></script>
+</html>
