@@ -87,7 +87,6 @@ body{
 
 }
 
-
 .form__input-container-item:hover {
     border: 2px solid #1BB55C;
     margin: 0px;
@@ -108,7 +107,6 @@ body{
 .form__notice{
     color:#263238;
     font-size: 12px;
-    /* margin: 5%; */
 }
 
 .form__notice a {
@@ -137,7 +135,7 @@ body{
     font-size:12px;
 }
 
-@media(max-width: 1000px){
+@media(max-width: 600px){
     .form__input-container{
         grid-template-columns: 1fr;
     }
